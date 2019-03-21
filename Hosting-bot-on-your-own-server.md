@@ -27,7 +27,7 @@ I'll be running Debian 9 and the whole procedure will be based on it. Although i
 
 First, you need to clone this repository. Type ```git clone https://github.com/sszczep/Glocord.git```. 
 
-After it's done, let's head to our bot's directory: ```cd Glocord/bot```.
+After it's done, let's head to our bot's directory: ```cd Glocord```.
 
 Now we need to install all dependencies: ```npm i```.
 
