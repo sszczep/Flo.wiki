@@ -19,7 +19,7 @@ Now when you enter this link, you should be able to add bot to your own server.
 
 ## Setting up a server
 
-I'll be running Debian 9 and the whole procedure will be based on it. Although it shouldn't be much different on other systems.
+I'll be running Debian 9 and the whole procedure will be based on it, although it shouldn't be much different on other systems.
 
 ### Prerequisites
 - git and node installed
@@ -45,23 +45,8 @@ DISCORD_TOKEN=discord_token
 **Important note**: If you don't have a domain and are using IP address, you need to add *http://* before IP (eg. http://35.242.223.87)
 
 Finally, we can launch our bot. Type ```sudo node index```. You should see a log like:
-```
-[10:15:53 PM] [App] › …  awaiting  Starting app...
-[10:15:53 PM] [i18next] › …  awaiting  Configuring i18next...
-[10:15:53 PM] [i18next] › ℹ  info      Available languages: en, pl
-[10:15:53 PM] [i18next] › ✔  success   i18next successfully configured
-[10:15:53 PM] [Commands] › …  awaiting  Loading commands...
-[10:15:53 PM] [Commands] › ℹ  info      Available commands: index, help, language, list, regenerateSecret, webhooks
-[10:15:53 PM] [Commands] › ✔  success   Commands successfully loaded!
-[10:15:53 PM] [Discord] › ✔  success   Added events handlers
-[10:15:53 PM] [Discord] › …  awaiting  Logging to Discord...
-[10:15:54 PM] [Discord] › ✔  success   Successfully logged to Discord as Glocord#4917
-[10:15:54 PM] [Express] › …  awaiting  Creating server...
-[10:15:54 PM] [Express] › ✔  success   Attached middlewares
-[10:15:54 PM] [Express] › ✔  success   Added routes
-[10:15:54 PM] [Express] › ✔  success   Listening on port 670
-[10:15:54 PM] [App] › ✔  success   App launched successfully!
-```
+
+![logs](https://user-images.githubusercontent.com/21238816/54829047-d8b45800-4cb5-11e9-99fa-370366cfb9cb.png)
 
 It's all set! Wasn't that hard, was it?
 
