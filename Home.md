@@ -1,1 +1,1 @@
-Welcome to the Glocord wiki!
+Welcome to the Flo wiki!
